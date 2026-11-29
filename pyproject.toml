@@ -5,5 +5,5 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "google-adk>=2.14.1",
+    "google-adk[mcp]>=2.14.1",
 ]
